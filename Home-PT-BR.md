@@ -60,4 +60,4 @@ Aqui está uma lista e explicação de todos os novos mobs e chefes adicionados 
 ![Netherite Knight's Ring](https://user-images.githubusercontent.com/69636968/216420832-7d022367-4d22-4bf1-91bf-de81a40650ff.png)
 * _**IMPOSSÍVEL DE OBTER**_
 * Concede ao usuário Last Stretch (Ultimo Suspiro). Dropa do [Cavaleiro de Netherita](https://github.com/nzuum/custom-head-mobs/wiki/Home-PT-BR#cavaleiro-de-netherita)
-* _Last Strech concede ao jogador regeneração 2 quando com metade da vida e resistência 3 quando com 2 corações e meio ou menos._
+* _Last Stretch concede ao jogador regeneração 2 quando com metade da vida e resistência 3 quando com 2 corações e meio ou menos._
