@@ -4,32 +4,32 @@ Hereby is a list and explanation of all new mobs and bosses currently added, asw
 
 # Mobs
 ## Zombie Runner
-![Zombie Runner](https://user-images.githubusercontent.com/69636968/216409081-83a094fc-4944-4f5e-bca1-238866c4e5bd.png)
-The zombie runner is a faster variant of the original zombie. It can drop the [Skin of Sleipnir](https://github.com/nzuum/custom-head-mobs/wiki#skin-of-sleipnir) accessory.
+![Zombie Runner](https://user-images.githubusercontent.com/69636968/216418783-b0701a78-8317-4ab7-8241-c24a0ec2938d.png)
+* The zombie runner is a faster variant of the original zombie. It can drop the [Skin of Sleipnir](https://github.com/nzuum/custom-head-mobs/wiki#skin-of-sleipnir) accessory.
 
 ## Zombie Tank
-![image](https://minecraft-heads.com/media/k2/items/cache/36fd9a5c12e580a3af8eae43c2bd1b85_XS.jpg)
+![Zombie Tank](https://user-images.githubusercontent.com/69636968/216418849-5b46e27d-a2ec-47bc-b2d0-df1f57231384.png)
 * The zombie tank is a slower, but stronger variant of the original zombie. When a player gets hit by it, it will inflict poison and slowness. It can drop the **Brute's Heart** accessory.
 
 ## Skeleton Warrior
-![image](https://minecraft-heads.com/media/k2/items/cache/bfdec72252684e0020e19420287ea675_XS.jpg)
+![Skeleton Warrior](https://user-images.githubusercontent.com/69636968/216418922-e5ad3e4e-a419-4726-85da-abc6931342e2.png)
 * The skeleton warrior is a sword-wielding variant of the skeleton. It drops no accessories.
 
 ## Skeleton King
-![image](https://minecraft-heads.com/media/k2/items/cache/50b006a657c7ed8bdb2dd3f914fa7b81_XS.jpg)
+![Skeleton King](https://user-images.githubusercontent.com/69636968/216418953-62d3103f-f938-47ca-92f4-84d3a22bc0af.png)
 * The skeleton king is another sword-wielding variant of the skeleton, except this one wields a golden sword enchanted with knockback and sharpness. It can drop the **King's Skull** accessory.
 
 ## Wither Skeleton Archer
-![image](https://minecraft-heads.com/media/k2/items/cache/9cb334db495da123bd90088df8e9770c_XS.jpg)
+![Wither Skeleton Archer](https://user-images.githubusercontent.com/69636968/216418977-50ed2857-6735-421f-b20a-9793f1ed455d.png)
 * The wither skeleton archer is a bow-wielding variant of the wither skeleton, equipped with a power 3 bow, they are guaranteed to be a hassle for the non-prepared. It drops no accessories.
 
 ## Wither Skeleton King
-![image](https://minecraft-heads.com/media/k2/items/cache/cff6626a333ba2e27eebc4f181def288_XS.jpg)
+![Wither Skeleton King](https://user-images.githubusercontent.com/69636968/216419005-7a6dde7c-9283-497f-a68a-84ba792e9132.png)
 * The wither skeleton king is a variant of the [Skeleton King](https://github.com/nzuum/custom-head-mobs/wiki#skeleton-king), It is significantly stronger, wielding a powerful diamond sword. It drops the **Wither King's Skull** accessory.
 
 # Bosses
 ## Netherite Knight (Command Only)
-![image](https://minecraft-heads.com/media/k2/items/cache/189561520451dc89ca979cda8aa732a7_XS.jpg)
+![Netherite King](https://user-images.githubusercontent.com/69636968/216419055-449fec0d-0dcd-4f57-abfa-0425575c6a7a.png)
 * The netherite knight is a new challenging boss, currently in development. It drops the **Netherite King's Helmet** and the **Netherite King's Ring**
 * To summon him, simply run the following command:
 * `/function chm:bosses/netherite_knight`
