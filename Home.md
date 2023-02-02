@@ -5,7 +5,7 @@ Hereby is a list and explanation of all new mobs and bosses currently added, asw
 # Mobs
 ## Zombie Runner
 ![Zombie Runner](https://user-images.githubusercontent.com/69636968/216409081-83a094fc-4944-4f5e-bca1-238866c4e5bd.png)
-The zombie runner is a faster variant of the original zombie. It can drop the [Skin of Sleipnir](https://github.com/nzuum/custom-head-mobs/wiki#skin-of sleipnir) accessory.
+The zombie runner is a faster variant of the original zombie. It can drop the [Skin of Sleipnir](https://github.com/nzuum/custom-head-mobs/wiki#skin-of-sleipnir) accessory.
 
 ## Zombie Tank
 ![image](https://minecraft-heads.com/media/k2/items/cache/36fd9a5c12e580a3af8eae43c2bd1b85_XS.jpg)
