@@ -34,7 +34,7 @@ Aqui está uma lista e explicação de todos os novos mobs e chefes adicionados 
 # Chefões
 ## Cavaleiro de Netherita
 ![Netherite King](https://user-images.githubusercontent.com/69636968/216419055-449fec0d-0dcd-4f57-abfa-0425575c6a7a.png)
-* _**SO POSSÍVEL VIA COMANDOS**_
+* _**SÓ POSSÍVEL VIA COMANDOS**_
 * O cavaleiro de netherita é um novo chefe desafiador, atualmente em desenvolvimento. Ele dropa o **Netherite Knight's Helmet** (ainda não) e o [Netherite Knight's Ring](https://github.com/nzuum/custom-head-mobs/wiki/Home-PT-BR#netherite-knights-ring)
 * _Para invocá-lo, basta executar o seguinte comando:_
 * `/function chm:bosses/netherite_knight`
@@ -55,6 +55,6 @@ Aqui está uma lista e explicação de todos os novos mobs e chefes adicionados 
 * Concede ao usuário resistência 2. Dropa de [wither esqueletos reis.](https://github.com/nzuum/custom-head-mobs/wiki/Home-PT-BR#wither-esqueleto-rei)
 ## Netherite Knight's Ring
 ![Netherite Knight's Ring](https://user-images.githubusercontent.com/69636968/216420832-7d022367-4d22-4bf1-91bf-de81a40650ff.png)
-* _**IMPOSSIVEL DE OBTER**_
+* _**IMPOSSÍVEL DE OBTER**_
 * Concede ao usuário Last Stretch (Ultimo Suspiro). Dropa do [Cavaleiro de Netherita](https://github.com/nzuum/custom-head-mobs/wiki/Home-PT-BR#cavaleiro-de-netherita)
 * _Last Strech concede ao jogador regeneração 2 quando com metade da vida e resistência 3 quando com 2 corações e meio ou menos._
