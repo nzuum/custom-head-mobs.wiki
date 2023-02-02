@@ -1,5 +1,6 @@
 # THIS DATAPACK IS FOR MINECRAFT 1.18.2!!
-I have no idea if this datapack works beyond this version, that is, if you find a bug using it in another version, you know why.
+I have no idea if this datapack works well beyond this version, that is, if you find a bug using it in another version, you know why.
+It should work fine on 1.19.x and so on, but im putting this here just in case.
 
 # Welcome to the CHM wiki!
 
