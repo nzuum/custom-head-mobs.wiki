@@ -9,7 +9,7 @@ Hereby is a list and explanation of all new mobs and bosses currently added, asw
 
 ## Zombie Tank
 ![Zombie Tank](https://user-images.githubusercontent.com/69636968/216418849-5b46e27d-a2ec-47bc-b2d0-df1f57231384.png)
-* The zombie tank is a slower, but stronger variant of the original zombie. When a player gets hit by it, it will inflict poison and slowness. It can drop the **Brute's Heart** accessory.
+* The zombie tank is a slower, but stronger variant of the original zombie. When a player gets hit by it, it will inflict poison and slowness. It can drop the [Brute's Heart](https://github.com/nzuum/custom-head-mobs/wiki#brute's-Heart) accessory.
 
 ## Skeleton Warrior
 ![Skeleton Warrior](https://user-images.githubusercontent.com/69636968/216418922-e5ad3e4e-a419-4726-85da-abc6931342e2.png)
@@ -49,7 +49,7 @@ Hereby is a list and explanation of all new mobs and bosses currently added, asw
 * Grants the user resistance 2. Drops from [Wither King Skeletons.](https://github.com/nzuum/custom-head-mobs/wiki#wither-skeleton-king)
 ## Netherite Knight's Ring _**UNOBTAINABLE**_
 ![Netherite Knight's Ring](https://user-images.githubusercontent.com/69636968/216420832-7d022367-4d22-4bf1-91bf-de81a40650ff.png)
-* Grants the user Last Stretch. Drops from [The Netherite Knight.](https://github.com/nzuum/custom-head-mobs/wiki#Netherite Knight)
+* Grants the user Last Stretch. Drops from [The Netherite Knight.](https://github.com/nzuum/custom-head-mobs/wiki#netherite-knight)
  - Last Strech grants the player regeneration 2 when at half health, and resistance 3 when on 2 and a half hearts.
 
 
