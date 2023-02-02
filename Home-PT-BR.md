@@ -37,7 +37,7 @@ Aqui está uma lista e explicação de todos os novos mobs e chefes adicionados 
 * _**SÓ POSSÍVEL VIA COMANDOS**_
 * O cavaleiro de netherita é um novo chefe desafiador, atualmente em desenvolvimento. Ele dropa o **Netherite Knight's Helmet** (ainda não) e o [Netherite Knight's Ring](https://github.com/nzuum/custom-head-mobs/wiki/Home-PT-BR#netherite-knights-ring)
 * _Para invocá-lo, basta executar o seguinte comando:_
-* `/function chm:bosses/netherite_knight`
+* `/function chm:boss/netherite_knight`
 
 # Accessórios
 ## Skin of Sleipnir
