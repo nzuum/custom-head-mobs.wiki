@@ -36,4 +36,9 @@ Hereby is a list and explanation of all new mobs and bosses currently added, asw
 
 # Accessories
 ## Skin of Sleipnir
+![Dried Kelp](https://user-images.githubusercontent.com/69636968/216419270-1bdaca92-70a1-45fc-84b7-881841c3745e.png)
+* Grants the user speed 1. Drops from [Runner Zombies.](https://github.com/nzuum/custom-head-mobs/wiki#zombie-runner)
+## Brute's Heart
+![Dried Kelp](https://user-images.githubusercontent.com/69636968/216419270-1bdaca92-70a1-45fc-84b7-881841c3745e.png)
+* Grants the user strength 1, but also grants slowness 2. Drops from [Tank Zombies.](https://github.com/nzuum/custom-head-mobs/wiki#zombie-tank)
 
