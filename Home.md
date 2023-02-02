@@ -37,7 +37,7 @@ Hereby is a list and explanation of all new mobs and bosses currently added, asw
 * _**COMMAND ONLY**_
 * The netherite knight is a new challenging boss, currently in development. It drops the **Netherite Knight's Helmet** (not yet) and the [Netherite Knight's Ring](https://github.com/nzuum/custom-head-mobs/wiki#netherite-knights-ring) 
 * _To summon him, simply run the following command:_
-* `/function chm:bosses/netherite_knight`
+* `/function chm:boss/netherite_knight`
 
 # Accessories
 ## Skin of Sleipnir
