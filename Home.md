@@ -6,7 +6,7 @@ It should work fine on 1.19.x and so on, but im putting this here just in case.
 
 Hereby is a list and explanation of all new mobs and bosses currently added, aswell as all as the effects of all the accessories and how to get them.
 
-# How to Equip Accessories
+### how to equip accessories
 ![Accessories](https://user-images.githubusercontent.com/69636968/216425308-68c95362-5b57-4555-836a-a03cb60ee4f1.png)
 * Simply put an accessory item in any of the slots specified in the picture above.
 
