@@ -3,9 +3,9 @@
 Hereby is a list and explanation of all new mobs and bosses currently added, aswell as all as the effects of all the accessories and how to get them.
 
 # Mobs
-## Zombie Runner 
-![image](https://minecraft-heads.com/media/k2/items/cache/b436b5849473944e2d3dafdd8d6e1ede_XS.jpg)
-* The zombie runner is a faster variant of the original zombie. It can drop the **Skin of Sleipnir** accessory.
+## Zombie Runner
+![Zombie Runner](https://user-images.githubusercontent.com/69636968/216409081-83a094fc-4944-4f5e-bca1-238866c4e5bd.png)
+The zombie runner is a faster variant of the original zombie. It can drop the [Skin of Sleipnir](https://github.com/nzuum/custom-head-mobs/wiki#skin-of sleipnir) accessory.
 
 ## Zombie Tank
 ![image](https://minecraft-heads.com/media/k2/items/cache/36fd9a5c12e580a3af8eae43c2bd1b85_XS.jpg)
@@ -26,3 +26,14 @@ Hereby is a list and explanation of all new mobs and bosses currently added, asw
 ## Wither Skeleton King
 ![image](https://minecraft-heads.com/media/k2/items/cache/cff6626a333ba2e27eebc4f181def288_XS.jpg)
 * The wither skeleton king is a variant of the [Skeleton King](https://github.com/nzuum/custom-head-mobs/wiki#skeleton-king), It is significantly stronger, wielding a powerful diamond sword. It drops the **Wither King's Skull** accessory.
+
+# Bosses
+## Netherite Knight (Command Only)
+![image](https://minecraft-heads.com/media/k2/items/cache/189561520451dc89ca979cda8aa732a7_XS.jpg)
+* The netherite knight is a new challenging boss, currently in development. It drops the **Netherite King's Helmet** and the **Netherite King's Ring**
+* To summon him, simply run the following command:
+* `/function chm:bosses/netherite_knight`
+
+# Accessories
+## Skin of Sleipnir
+
