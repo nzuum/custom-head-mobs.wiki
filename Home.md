@@ -9,7 +9,7 @@ Hereby is a list and explanation of all new mobs and bosses currently added, asw
 
 ## Zombie Tank
 ![Zombie Tank](https://user-images.githubusercontent.com/69636968/216418849-5b46e27d-a2ec-47bc-b2d0-df1f57231384.png)
-* The zombie tank is a slower, but stronger variant of the original zombie. When a player gets hit by it, it will inflict poison and slowness. It can drop the [Brute's Heart](https://github.com/nzuum/custom-head-mobs/wiki#brute's-Heart) accessory.
+* The zombie tank is a slower, but stronger variant of the original zombie. When a player gets hit by it, it will inflict poison and slowness. It can drop the [Brute's Heart](https://github.com/nzuum/custom-head-mobs/wiki#brutes-heart) accessory.
 
 ## Skeleton Warrior
 ![Skeleton Warrior](https://user-images.githubusercontent.com/69636968/216418922-e5ad3e4e-a419-4726-85da-abc6931342e2.png)
@@ -17,7 +17,7 @@ Hereby is a list and explanation of all new mobs and bosses currently added, asw
 
 ## Skeleton King
 ![Skeleton King](https://user-images.githubusercontent.com/69636968/216418953-62d3103f-f938-47ca-92f4-84d3a22bc0af.png)
-* The skeleton king is another sword-wielding variant of the skeleton, except this one wields a golden sword enchanted with knockback and sharpness. It can drop the **King's Skull** accessory.
+* The skeleton king is another sword-wielding variant of the skeleton, except this one wields a golden sword enchanted with knockback and sharpness. It can drop the [King's Skull](https://github.com/nzuum/custom-head-mobs/wiki#kings-skull) accessory.
 
 ## Wither Skeleton Archer
 ![Wither Skeleton Archer](https://user-images.githubusercontent.com/69636968/216418977-50ed2857-6735-421f-b20a-9793f1ed455d.png)
@@ -25,12 +25,12 @@ Hereby is a list and explanation of all new mobs and bosses currently added, asw
 
 ## Wither Skeleton King
 ![Wither Skeleton King](https://user-images.githubusercontent.com/69636968/216419005-7a6dde7c-9283-497f-a68a-84ba792e9132.png)
-* The wither skeleton king is a variant of the [Skeleton King](https://github.com/nzuum/custom-head-mobs/wiki#skeleton-king), It is significantly stronger, wielding a powerful diamond sword. It drops the **Wither King's Skull** accessory.
+* The wither skeleton king is a variant of the [Skeleton King](https://github.com/nzuum/custom-head-mobs/wiki#skeleton-king), It is significantly stronger, wielding a powerful diamond sword. It drops the [Wither King's Skull](https://github.com/nzuum/custom-head-mobs/wiki#wither-kings-skull) accessory.
 
 # Bosses
 ## Netherite Knight (Command Only)
 ![Netherite King](https://user-images.githubusercontent.com/69636968/216419055-449fec0d-0dcd-4f57-abfa-0425575c6a7a.png)
-* The netherite knight is a new challenging boss, currently in development. It drops the **Netherite King's Helmet** and the **Netherite King's Ring**
+* The netherite knight is a new challenging boss, currently in development. It drops the **Netherite King's Helmet** and the [Netherite Knight's Ring](https://github.com/nzuum/custom-head-mobs/wiki#netherite-knights-ring) 
 * To summon him, simply run the following command:
 * `/function chm:bosses/netherite_knight`
 
