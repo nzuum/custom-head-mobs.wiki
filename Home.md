@@ -25,7 +25,7 @@ Hereby is a list and explanation of all new mobs and bosses currently added, asw
 
 ## Wither Skeleton King
 ![Wither Skeleton King](https://user-images.githubusercontent.com/69636968/216419005-7a6dde7c-9283-497f-a68a-84ba792e9132.png)
-* The wither skeleton king is a variant of the [Skeleton King](https://github.com/nzuum/custom-head-mobs/wiki#skeleton-king), It is significantly stronger, wielding a powerful diamond sword. It drops the [Wither King's Skull](https://github.com/nzuum/custom-head-mobs/wiki#wither-kings-skull) accessory.
+* The wither skeleton king is a variant of the [Skeleton King](https://github.com/nzuum/custom-head-mobs/wiki#skeleton-king), It is significantly stronger, wielding a powerful diamond sword. It can drop the [Wither King's Skull](https://github.com/nzuum/custom-head-mobs/wiki#wither-kings-skull) accessory.
 
 # Bosses
 ## Netherite Knight
