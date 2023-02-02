@@ -6,7 +6,7 @@ deve funcionar bem nas versões 1.19.x e depois, mais boto esse aviso aqui por p
 
 Aqui está uma lista e explicação de todos os novos mobs e chefes adicionados atualmente, bem como todos os efeitos de todos os acessórios e como obtê-los.
 
-# Como equipar acessórios.
+### como equipar acessórios.
 ![Accessories](https://user-images.githubusercontent.com/69636968/216425308-68c95362-5b57-4555-836a-a03cb60ee4f1.png)
 * Simplesmente coloque um acessório em um dos slots especificado na imagem acima.
 
