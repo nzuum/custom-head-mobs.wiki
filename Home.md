@@ -47,7 +47,7 @@ Hereby is a list and explanation of all new mobs and bosses currently added, asw
 ## Wither King's Skull
 ![Skeleton King](https://user-images.githubusercontent.com/69636968/216418953-62d3103f-f938-47ca-92f4-84d3a22bc0af.png)
 * Grants the user resistance 2. Drops from [Wither King Skeletons.](https://github.com/nzuum/custom-head-mobs/wiki#wither-skeleton-king)
-## Netherite Knight's Ring **__UNOBTAINABLE__**
+## Netherite Knight's Ring _**UNOBTAINABLE**_
 ![Netherite Knight's Ring](https://user-images.githubusercontent.com/69636968/216420832-7d022367-4d22-4bf1-91bf-de81a40650ff.png)
 * Grants the user Last Stretch. Drops from [The Netherite Knight.](https://github.com/nzuum/custom-head-mobs/wiki#Netherite Knight)
  - Last Strech grants the player regeneration 2 when at half health, and resistance 3 when on 2 and a half hearts.
