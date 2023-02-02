@@ -28,10 +28,11 @@ Hereby is a list and explanation of all new mobs and bosses currently added, asw
 * The wither skeleton king is a variant of the [Skeleton King](https://github.com/nzuum/custom-head-mobs/wiki#skeleton-king), It is significantly stronger, wielding a powerful diamond sword. It drops the [Wither King's Skull](https://github.com/nzuum/custom-head-mobs/wiki#wither-kings-skull) accessory.
 
 # Bosses
-## Netherite Knight (Command Only)
+## Netherite Knight
 ![Netherite King](https://user-images.githubusercontent.com/69636968/216419055-449fec0d-0dcd-4f57-abfa-0425575c6a7a.png)
+* _**COMMAND ONLY**_
 * The netherite knight is a new challenging boss, currently in development. It drops the **Netherite King's Helmet** and the [Netherite Knight's Ring](https://github.com/nzuum/custom-head-mobs/wiki#netherite-knights-ring) 
-* To summon him, simply run the following command:
+* _To summon him, simply run the following command:_
 * `/function chm:bosses/netherite_knight`
 
 # Accessories
@@ -48,8 +49,8 @@ Hereby is a list and explanation of all new mobs and bosses currently added, asw
 ![Skeleton King](https://user-images.githubusercontent.com/69636968/216418953-62d3103f-f938-47ca-92f4-84d3a22bc0af.png)
 * Grants the user resistance 2. Drops from [Wither King Skeletons.](https://github.com/nzuum/custom-head-mobs/wiki#wither-skeleton-king)
 ## Netherite Knight's Ring
-* _**UNOBTAINABLE**_
 ![Netherite Knight's Ring](https://user-images.githubusercontent.com/69636968/216420832-7d022367-4d22-4bf1-91bf-de81a40650ff.png)
+* _**UNOBTAINABLE**_
 * Grants the user Last Stretch. Drops from [The Netherite Knight.](https://github.com/nzuum/custom-head-mobs/wiki#netherite-knight)
 * _Last Strech grants the player regeneration 2 when at half health, and resistance 3 when on 2 and a half hearts._
 
