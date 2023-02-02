@@ -1,1 +1,1 @@
-CHM 0.2 is made by nzuum and this page is the only official page for download currently up.
+Custom Head Mobs is made by nzuum and this page is the only official page for download currently up.
