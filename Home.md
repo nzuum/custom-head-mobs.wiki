@@ -1,5 +1,5 @@
-# THIS DATAPACK WAS MADE FOR MINECRAFT 1.18.2
-may or may not work fine on versions beyond that.
+# THIS DATAPACK IS FOR MINECRAFT VERSION 1.18.2!!
+should work fine in versions 1.19.x and beyond, but I put this here just in case.
 
 # Welcome to the CHM wiki!
 
