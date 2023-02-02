@@ -50,7 +50,7 @@ Hereby is a list and explanation of all new mobs and bosses currently added, asw
 ![Skeleton King](https://user-images.githubusercontent.com/69636968/216418953-62d3103f-f938-47ca-92f4-84d3a22bc0af.png)
 * Grants the user resistance 1. Drops from [King Skeletons.](https://github.com/nzuum/custom-head-mobs/wiki#skeleton-king)
 ## Wither King's Skull
-![Skeleton King](https://user-images.githubusercontent.com/69636968/216418953-62d3103f-f938-47ca-92f4-84d3a22bc0af.png)
+![Wither Skeleton King](https://user-images.githubusercontent.com/69636968/216426309-d8d78cf1-e878-4d05-8485-d8d60e695691.png)
 * Grants the user resistance 2. Drops from [Wither King Skeletons.](https://github.com/nzuum/custom-head-mobs/wiki#wither-skeleton-king)
 ## Netherite Knight's Ring
 ![Netherite Knight's Ring](https://user-images.githubusercontent.com/69636968/216420832-7d022367-4d22-4bf1-91bf-de81a40650ff.png)
