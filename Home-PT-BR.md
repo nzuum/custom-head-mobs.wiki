@@ -19,9 +19,9 @@ Aqui está uma lista e explicação de todos os novos mobs e chefes adicionados 
 ![Skeleton Warrior](https://user-images.githubusercontent.com/69636968/216418922-e5ad3e4e-a419-4726-85da-abc6931342e2.png)
 * O esqueleto guerreiro é uma variante do esqueleto que empunha uma espada. Não pode dropar nenhum acessório.
 
-## Rei Esqueleto
+## Esqueleto Rei
 ![Skeleton King](https://user-images.githubusercontent.com/69636968/216418953-62d3103f-f938-47ca-92f4-84d3a22bc0af.png)
-* O rei esqueleto é outra variante do esqueleto empunhando espada, exceto que este empunha uma espada dourada encantada com repulsão e afiação. Ele pode dropar o acessório [King's Skull](https://github.com/nzuum/custom-head-mobs/wiki/Home-PT-BR#kings-skull).
+* O esqueleto rei é outra variante do esqueleto empunhando espada, exceto que este empunha uma espada dourada encantada com repulsão e afiação. Ele pode dropar o acessório [King's Skull](https://github.com/nzuum/custom-head-mobs/wiki/Home-PT-BR#kings-skull).
 
 ## Wither Esqueleto Arqueiro
 ![Wither Skeleton Archer](https://user-images.githubusercontent.com/69636968/216418977-50ed2857-6735-421f-b20a-9793f1ed455d.png)
@@ -42,18 +42,19 @@ Aqui está uma lista e explicação de todos os novos mobs e chefes adicionados 
 # Accessórios
 ## Skin of Sleipnir
 ![Dried Kelp](https://user-images.githubusercontent.com/69636968/216419270-1bdaca92-70a1-45fc-84b7-881841c3745e.png)
-* Grants the user speed 1. Drops from [Runner Zombies.](https://github.com/nzuum/custom-head-mobs/wiki/Home-PT-BR#zumbi-corredor)
+* Concede ao usuário velocidade 1. Dropa de [zumbis corredores.](https://github.com/nzuum/custom-head-mobs/wiki/Home-PT-BR#zumbi-corredor)
+
 ## Brute's Heart
 ![Spider Eye](https://user-images.githubusercontent.com/69636968/216419916-45cc7696-3b7a-4f7f-a8f5-bd8c79f8f5cf.png)
-* Grants the user strength 1, but also grants slowness 2. Drops from [Tank Zombies.](https://github.com/nzuum/custom-head-mobs/wiki/Home-PT-BR#zumbi-tanque)
+* Concede ao usuário força 1, mas também lentidão 2. Dropa de [zumbis tanques.](https://github.com/nzuum/custom-head-mobs/wiki/Home-PT-BR#zumbi-tanque)
 ## King's Skull
 ![Skeleton King](https://user-images.githubusercontent.com/69636968/216418953-62d3103f-f938-47ca-92f4-84d3a22bc0af.png)
-* Grants the user resistance 1. Drops from [King Skeletons.](https://github.com/nzuum/custom-head-mobs/wiki/Home-PT-BR#esqueleto-rei)
+* Concede ao usuário resistência 1. Dropa de [esqueletos reis.](https://github.com/nzuum/custom-head-mobs/wiki/Home-PT-BR#esqueleto-rei)
 ## Wither King's Skull
 ![Wither Skeleton King](https://user-images.githubusercontent.com/69636968/216426309-d8d78cf1-e878-4d05-8485-d8d60e695691.png)
-* Grants the user resistance 2. Drops from [Wither King Skeletons.](https://github.com/nzuum/custom-head-mobs/wiki/Home-PT-BR#wither-esqueleto-rei)
+* Concede ao usuário resistência 2. Dropa de [wither esqueletos reis.](https://github.com/nzuum/custom-head-mobs/wiki/Home-PT-BR#wither-esqueleto-rei)
 ## Netherite Knight's Ring
 ![Netherite Knight's Ring](https://user-images.githubusercontent.com/69636968/216420832-7d022367-4d22-4bf1-91bf-de81a40650ff.png)
-* _**UNOBTAINABLE**_
-* Grants the user Last Stretch. Drops from [The Netherite Knight.](https://github.com/nzuum/custom-head-mobs/wiki/Home-PT-BR#cavaleiro-de-netherita)
-* _Last Strech grants the player regeneration 2 when at half health, and resistance 3 when on 2 and a half hearts._
+* _**IMPOSSIVEL DE OBTER**_
+* Concede ao usuário Last Stretch (Ultimo Suspiro). Dropa do [Cavaleiro de Netherita](https://github.com/nzuum/custom-head-mobs/wiki/Home-PT-BR#cavaleiro-de-netherita)
+* _Last Strech concede ao jogador regeneração 2 quando com metade da vida e resistência 3 quando com 2 corações e meio ou menos._
