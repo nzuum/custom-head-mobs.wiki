@@ -56,8 +56,7 @@ Aqui está uma lista e explicação de todos os novos mobs e chefes adicionados 
 ## Wither King's Skull
 ![Wither Skeleton King](https://user-images.githubusercontent.com/69636968/216426309-d8d78cf1-e878-4d05-8485-d8d60e695691.png)
 * Concede ao usuário resistência 2. Dropa de [wither esqueletos reis.](https://github.com/nzuum/custom-head-mobs/wiki/Home-PT-BR#wither-esqueleto-rei)
-## Netherite Knight's Ring
-![Netherite Knight's Ring](https://user-images.githubusercontent.com/69636968/216420832-7d022367-4d22-4bf1-91bf-de81a40650ff.png)
-* _**IMPOSSÍVEL DE OBTER**_
+## Netherite Knight's Crystal
+![Netherite Knight's Crystal](https://user-images.githubusercontent.com/69636968/216490318-cda8b08d-10df-41a0-814a-9529f2b57d66.png)
 * Concede ao usuário Last Stretch (Ultimo Suspiro). Dropa do [Cavaleiro de Netherita](https://github.com/nzuum/custom-head-mobs/wiki/Home-PT-BR#cavaleiro-de-netherita)
 * _Last Stretch concede ao jogador regeneração 2 quando com metade da vida e resistência 3 quando com 2 corações e meio ou menos._
