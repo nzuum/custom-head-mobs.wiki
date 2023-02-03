@@ -35,10 +35,10 @@ Aqui está uma lista e explicação de todos os novos mobs e chefes adicionados 
 * O wither esqueleto rei é uma variante do [Rei Esqueleto](https://github.com/nzuum/custom-head-mobs/wiki#rei-esqueleto), ele é significativamente mais forte, empunhando uma poderosa espada de diamante. Ele pode dropar o acessório [Wither King's Skull](https://github.com/nzuum/custom-head-mobs/wiki/Home-PT-BR#wither-kings-skull).
 
 # Chefões
-## Cavaleiro de Netherita
+## Cavaleiro de Netherita 
 ![Netherite King](https://user-images.githubusercontent.com/69636968/216419055-449fec0d-0dcd-4f57-abfa-0425575c6a7a.png)
-* _**SÓ POSSÍVEL VIA COMANDOS**_
-* O cavaleiro de netherita é um novo chefe desafiador, atualmente em desenvolvimento. Ele dropa o **Netherite Knight's Helmet** (ainda não) e o [Netherite Knight's Ring](https://github.com/nzuum/custom-head-mobs/wiki/Home-PT-BR#netherite-knights-ring)
+* (INCOMPLETO)
+=* O cavaleiro de netherita é um novo chefe desafiador. Ele dropa o **Netherite Knight's Helmet** e o [Netherite Knight's Crystal](https://github.com/nzuum/custom-head-mobs/wiki/Home-PT-BR#netherite-knights-crystal)
 * _Para invocá-lo, basta executar o seguinte comando:_
 * `/function chm:boss/netherite_knight`
 
