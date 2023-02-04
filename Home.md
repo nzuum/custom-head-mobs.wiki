@@ -54,7 +54,7 @@ Hereby is a list and explanation of all new mobs and bosses currently added, asw
 ![Wither Skeleton King](https://user-images.githubusercontent.com/69636968/216426309-d8d78cf1-e878-4d05-8485-d8d60e695691.png)
 * Grants the user resistance 2. Drops from [Wither King Skeletons.](https://github.com/nzuum/custom-head-mobs/wiki#wither-skeleton-king)
 ## Netherite Knight's Crystal
-![Netherite Knight's Crystal](https://user-images.githubusercontent.com/69636968/216420832-7d022367-4d22-4bf1-91bf-de81a40650ff.png)
+![Netherite Knight's Crystal](https://user-images.githubusercontent.com/69636968/216490318-cda8b08d-10df-41a0-814a-9529f2b57d66.png)
 * Grants the user Last Stretch. Drops from [The Netherite Knight.](https://github.com/nzuum/custom-head-mobs/wiki#netherite-knight)
 * _Last Stretch grants the player regeneration 2 when at half health, and resistance 3 when on 2 and a half hearts._
 
