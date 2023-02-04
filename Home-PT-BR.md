@@ -38,7 +38,7 @@ Aqui está uma lista e explicação de todos os novos mobs e chefes adicionados 
 ## Cavaleiro de Netherita 
 ![Netherite King](https://user-images.githubusercontent.com/69636968/216419055-449fec0d-0dcd-4f57-abfa-0425575c6a7a.png)
 * O cavaleiro de netherita é um novo chefe desafiador. Ele dropa o **Netherite Knight's Helmet** e o [Netherite Knight's Crystal](https://github.com/nzuum/custom-head-mobs/wiki/Home-PT-BR#netherite-knights-crystal)
-* _Para invocá-lo, basta seguir as instruções do video a seguir:
+* _Para invocá-lo, basta craftar a [Boss Chalice](https://github.com/nzuum/custom-head-mobs/wiki/Recipes#boss-chalice-netherite-knight) dele, e dropar ela em fogo das almas.
 
 # Accessórios
 ## Skin of Sleipnir
