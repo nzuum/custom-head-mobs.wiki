@@ -38,9 +38,9 @@ Hereby is a list and explanation of all new mobs and bosses currently added, asw
 ## Netherite Knight
 ![Netherite King](https://user-images.githubusercontent.com/69636968/216419055-449fec0d-0dcd-4f57-abfa-0425575c6a7a.png)
 * _**COMMAND ONLY**_
-* The netherite knight is a new challenging boss, currently in development. It drops the **Netherite Knight's Helmet** (not yet) and the [Netherite Knight's Ring](https://github.com/nzuum/custom-head-mobs/wiki#netherite-knights-ring) 
-* _To summon him, simply run the following command:_
-* `/function chm:boss/netherite_knight`
+* The Netherite Knight is a new challenging bossfight. It drops the **Netherite Knight's Helmet** and the [Netherite Knight's Crystal](https://github.com/nzuum/custom-head-mobs/wiki/Home-EN-US#netherite-knights-crystal)
+* To summon him, simply craft his [Boss Chalice](https://github.com/nzuum/custom-head-mobs/wiki/Recipes#boss-chalice-netherite-knight) and drop it in Soul Fire. This will start the summoning process, which can be interrupted if the item is picked up again.
+
 
 # Accessories
 ## Skin of Sleipnir
